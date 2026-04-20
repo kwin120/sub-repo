@@ -1,6 +1,6 @@
 # Plan: Integrate Python Test Engine with Vue/Electron
 
-## TL;DR
+## TL;DR 
 
 Bundle the Python test engine with the Electron app by adding a small CLI wrapper around `TestEngine` that exposes two subcommands (`list` and `run`) which emit/consume JSON. Expose IPC handlers in the Electron main process that call the bundled engine executable (via `execFile`), add a small preload API to the renderer, and replace `gui.py` with a modern Vue component that renders test metadata, parameter forms and runs tests. Package the engine as a standalone executable (PyInstaller) and include it in the Electron build so Python is distributed with the app.
 
